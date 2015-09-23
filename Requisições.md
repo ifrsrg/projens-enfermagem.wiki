@@ -1,0 +1,13 @@
+- O que é a luta antimanicomial? (princípios, bandeiras, histórico Brasil e RS)
+- Quem somos (lista das entidades, breve histórico, contato)
+- Notícias (essa parte ficaria bem destacada, na página central)
+- Agenda
+- Denúncias
+- Vídeos (poderíamos pedir aos militantes fazerem uploads dos vídeos que têm em casa no youtube, daí colocamos os links e fazemos uma videoteca, sei que a Sol tem milhões de coisas importantes gravadas).
+- Precisa de ajuda? (algum link para pessoas que estão em sofrimento ou familiares terem informações sobre sofrimento psíquico, sobre os serviços disponíveis, seus direitos, sobre como agir sem recorrer a manicômios ou a internação como primeiro recurso... Assim estaríamos divulgando a luta para a população em geral, que pouco sabe sobre a luta, e tendo efeito direto na vida dos usuários).
+- O que é a RAPS?
+- Direitos dos usuários
+- Arquivo (arquivo de notícias, documentos históricos, etc...) - poderíamos dividir por região do estado?
+- Links (facebook do movimento, outras entidades, etc.)
+- Recursos (livros, manuais, artigos, legislação...)
+- Conselhos de saúde, comissões de saúde mental (contatos dos municipais e estadual)## 
